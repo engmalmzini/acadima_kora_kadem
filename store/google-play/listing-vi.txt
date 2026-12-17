@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Danh sách Google Play — Tiếng Việt
+(Tuân thủ chính sách Metadata của Google Play)
+═══════════════════════════════════════════
+
+■ Tên ứng dụng (tối đa 30 ký tự)
+───────────────────────────────────────────
+Học viện Huấn luyện Bóng đá
+(28 ký tự)
+
+■ Mô tả ngắn (tối đa 80 ký tự)
+───────────────────────────────────────────
+Huấn luyện bóng đá theo vị trí: bài tập hàng ngày, tiến độ và hạng.
+(72 ký tự)
+
+■ Mô tả đầy đủ (tối đa 5000 ký tự)
+───────────────────────────────────────────
+
+Học viện Huấn luyện Bóng đá là nền tảng kết hợp kế hoạch tập luyện hàng ngày có cấu trúc, bài tập bóng đá theo vị trí, hệ thống hạng và cộng đồng cầu thủ dành cho người chơi phong trào và trẻ.
+
+Dù bạn là thủ môn, hậu vệ, tiền vệ hay tiền đạo, ứng dụng cung cấp chương trình tập luyện phù hợp vai trò trên sân. Mỗi ngày tập luyện gồm các bài tập tiến bộ để phát triển kỹ năng bóng đá, thể lực, tốc độ, kiểm soát bóng và nhận thức chiến thuật.
+
+Tại sao chọn Học viện Huấn luyện Bóng đá?
+
+Chúng tôi tập trung vào cầu thủ bóng đá. Tập luyện thủ môn khác với tiền đạo, và tiền vệ cần kế hoạch khác hậu vệ. Ứng dụng được thiết kế để hỗ trợ phát triển kỹ năng từ mức mới bắt đầu đến nâng cao.
+
+Kế hoạch tập luyện hàng ngày theo vị trí và cấp độ
+
+- Chọn vị trí: thủ môn, hậu vệ, tiền vệ hoặc tiền đạo
+- Đặt cấp độ tập luyện
+- Theo chương trình 30 ngày bài tập có tổ chức
+- Mỗi ngày tập luyện gồm bài tập kèm hướng dẫn
+- Tiến độ độc lập theo từng vị trí và cấp độ
+- Tiến độ lưu trên thiết bị và đồng bộ với tài khoản khi đăng nhập
+
+Theo dõi tiến độ và hệ thống hạng
+
+Hoàn thành mỗi ngày tập luyện để nhận điểm hạng, nâng bạn từ Mới bắt đầu lên Phong trào, Trung cấp, Chuyên nghiệp và Hạng Sao. Theo dõi ngày đã hoàn thành, tiến độ kế hoạch và tổng điểm trên bảng điều khiển rõ ràng.
+
+Cộng đồng cầu thủ tương tác
+
+Tham gia cộng đồng bóng đá trong ứng dụng:
+- Đăng kinh nghiệm tập luyện, kỹ năng và câu hỏi
+- Tải ảnh và video cá nhân về nội dung tập luyện
+- Theo dõi cầu thủ khác và tương tác bằng thích và bình luận
+- Dùng tài khoản khách trên thiết bị hoặc tạo tài khoản đầy đủ để đồng bộ
+
+Nội dung cộng đồng được kiểm duyệt để bảo vệ bản quyền và duy trì trải nghiệm tôn trọng.
+
+Hồ sơ vận động viên
+
+Tạo hồ sơ với tên người dùng, ảnh, vị trí, hạng, điểm và bài đăng cộng đồng.
+
+Bắt đầu
+
+Bạn có thể bắt đầu tập luyện mà không cần đăng ký. Tiến độ lưu trên thiết bị, và bạn có thể tạo tài khoản sau để đồng bộ dữ liệu và tham gia cộng đồng. Hỗ trợ đăng nhập bằng email hoặc Google.
+
+Ứng dụng dành cho ai?
+
+- Cầu thủ bóng đá mới bắt đầu
+- Người chơi phong trào cần kế hoạch tập luyện có cấu trúc
+- Cầu thủ trẻ muốn phát triển thêm kỹ năng
+- Cầu thủ ở mọi vị trí trên sân
+- Ai muốn cải thiện thể lực bóng đá một cách có hệ thống
+
+Tính năng bổ sung
+
+- Giao diện dễ sử dụng
+- Hỗ trợ đa ngôn ngữ
+- Bài kiểm tra vị trí giúp chọn vai trò
+- Đổi vị trí và cấp độ trong cài đặt
+- Đặt lại tiến độ khi cần
+- Chính sách quyền riêng tư và điều khoản sử dụng trong ứng dụng
+
+Chọn vị trí, bắt đầu tập luyện, theo dõi tiến độ và kết nối với cộng đồng cầu thủ.
+
+───────────────────────────────────────────
+Ghi chú tuân thủ Google Play:
+- Không emoji trong tiêu đề hoặc mô tả ngắn
+- Không tuyên bố xếp hạng (tốt nhất, số 1, hàng đầu)
+- Không tuyên bố không thể xác minh
+- Không kêu gọi tải xuống
+- Không hứa kết quả đảm bảo
+- Mô tả khớp với tính năng thực tế của ứng dụng

@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Google Play Listing — English
+(Compliant with Google Play Metadata policy)
+═══════════════════════════════════════════
+
+■ App Name (30 characters max)
+───────────────────────────────────────────
+Football Training Academy
+(25 characters)
+
+■ Short Description (80 characters max)
+───────────────────────────────────────────
+Football training by position: daily drills, progress tracking & ranks.
+(71 characters)
+
+■ Full Description (up to 5000 characters)
+───────────────────────────────────────────
+
+Football Training Academy is a training platform that combines structured daily workout plans, position-specific soccer drills, a rank system, and a player community for amateurs and youth players.
+
+Whether you are a goalkeeper, defender, midfielder, or forward, the app provides a training program suited to your role on the field. Each training day includes progressive exercises to develop football skills, soccer fitness, speed, ball control, and tactical awareness.
+
+Why Football Training Academy?
+
+We focus specifically on the football player. Goalkeeper training differs from striker training, and midfielders need a different plan than defenders. The app is designed to support skill development from beginner to advanced levels.
+
+Daily Training Plan by Position and Level
+
+- Choose your position: goalkeeper, defender, midfielder, or forward
+- Set your training level
+- Follow a structured 30-day program of organized drills
+- Each training day includes exercises with guidance
+- Independent progress per position and level
+- Progress saves on your device and syncs to your account when you sign in
+
+Progress Tracking and Rank System
+
+Complete each training day to earn rank points that advance you from Beginner to Amateur, Intermediate, Professional, and Star rank. Track completed training days, plan completion, and total points on a clear progress dashboard.
+
+Interactive Player Community
+
+Participate in the in-app football community:
+- Post training experiences, skills, and questions
+- Upload personal photos and videos of your training content
+- Follow other players and engage with likes and comments
+- Use a guest account on your device or create a full account to sync
+
+Community content is reviewed to protect copyright and maintain a respectful experience.
+
+Your Athlete Profile
+
+Create a profile with your username, photo, position, rank, points, and community posts.
+
+Get Started
+
+You can start training without registering. Progress is saved on your device, and you can create an account later to sync data and join the community. Sign in with email or Google is supported.
+
+Who Is This App For?
+
+- Beginner football players
+- Amateur soccer players seeking a structured training plan
+- Youth players wanting extra skill development
+- Players in all field positions
+- Anyone improving football-specific fitness in a structured way
+
+More Features
+
+- Easy-to-use interface
+- Multiple language support
+- Position quiz to help you choose your role
+- Change position and training level in settings
+- Reset progress when needed
+- Privacy policy and terms of use in the app
+
+Pick your position, start training, track your progress, and connect with the player community.
+
+───────────────────────────────────────────
+Google Play policy compliance notes:
+- No emojis in title or short description
+- No ranking claims (best, #1, top, most)
+- No unverifiable claims (thousands of users, testimonials)
+- No download/install CTAs (download now, install today)
+- No guaranteed results promises
+- Description matches actual app features

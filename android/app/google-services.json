@@ -1,0 +1,100 @@
+{
+  "project_info": {
+    "project_number": "831685604564",
+    "project_id": "acadimakorakadem",
+    "storage_bucket": "acadimakorakadem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831685604564:android:7a566ca99498b659103741",
+        "android_client_info": {
+          "package_name": "com.engalmzinifes.footballacadime"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "831685604564-gtu93gp5dqk58pasckaqulca5g6qkd1l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.engalmzinifes.footballacadime",
+            "certificate_hash": "36b533af22214974d18a19d1428ddf831143070f"
+          }
+        },
+        {
+          "client_id": "831685604564-mttdkt4u0hm46llkn6tpa36qg53u29o6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.engalmzinifes.footballacadime",
+            "certificate_hash": "9e054ac351acd3e81b30cc90cfadaa45e96ec065"
+          }
+        },
+        {
+          "client_id": "831685604564-bn2rfbe3bg5ob9j31sts55ps21suhj4b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDelF0JxPvZKpBaWlwiqbeq01QM3mxJkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "831685604564-bn2rfbe3bg5ob9j31sts55ps21suhj4b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831685604564:android:829b96793b6f108b103741",
+        "android_client_info": {
+          "package_name": "com.engalmzinifes.footballacadime.acadima_kora_kadem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "831685604564-jao8net4elqsmlhbofbf7lijevl4v9ke.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.engalmzinifes.footballacadime.acadima_kora_kadem",
+            "certificate_hash": "36b533af22214974d18a19d1428ddf831143070f"
+          }
+        },
+        {
+          "client_id": "831685604564-vgebfmksdgm8s5vle48ktini3ch1a4j3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.engalmzinifes.footballacadime.acadima_kora_kadem",
+            "certificate_hash": "9e054ac351acd3e81b30cc90cfadaa45e96ec065"
+          }
+        },
+        {
+          "client_id": "831685604564-bn2rfbe3bg5ob9j31sts55ps21suhj4b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDelF0JxPvZKpBaWlwiqbeq01QM3mxJkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "831685604564-bn2rfbe3bg5ob9j31sts55ps21suhj4b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Fiche Google Play — Français
+(Conforme à la politique Metadata de Google Play)
+═══════════════════════════════════════════
+
+■ Nom de l'application (30 caractères max)
+───────────────────────────────────────────
+Académie d'entraînement foot
+(28 caractères)
+
+■ Description courte (80 caractères max)
+───────────────────────────────────────────
+Entraînement foot par poste : drills quotidiens, suivi des progrès et rangs.
+(74 caractères)
+
+■ Description complète (jusqu'à 5000 caractères)
+───────────────────────────────────────────
+
+Académie d'entraînement de football est une plateforme qui combine des plans d'entraînement quotidiens structurés, des exercices de football adaptés à votre poste, un système de rangs et une communauté de joueurs pour amateurs et jeunes.
+
+Que vous soyez gardien, défenseur, milieu de terrain ou attaquant, l'application propose un programme d'entraînement adapté à votre rôle sur le terrain. Chaque jour d'entraînement comprend des exercices progressifs pour développer les compétences footballistiques, la condition physique, la vitesse, le contrôle du ballon et la conscience tactique.
+
+Pourquoi Académie d'entraînement de football ?
+
+Nous nous concentrons spécifiquement sur le joueur de football. L'entraînement du gardien diffère de celui de l'attaquant, et les milieux ont besoin d'un plan différent des défenseurs. L'application est conçue pour accompagner le développement des compétences du niveau débutant au niveau avancé.
+
+Plan d'entraînement quotidien par poste et niveau
+
+- Choisissez votre poste : gardien, défenseur, milieu ou attaquant
+- Définissez votre niveau d'entraînement
+- Suivez un programme structuré de 30 jours d'exercices organisés
+- Chaque jour d'entraînement comprend des exercices avec des instructions
+- Progression indépendante par poste et par niveau
+- La progression est enregistrée sur votre appareil et synchronisée avec votre compte lors de la connexion
+
+Suivi des progrès et système de rangs
+
+Complétez chaque jour d'entraînement pour gagner des points de rang qui vous font progresser de Débutant à Amateur, Intermédiaire, Professionnel et Rang Étoile. Suivez les jours d'entraînement terminés, l'avancement du plan et vos points totaux sur un tableau de bord clair.
+
+Communauté de joueurs interactive
+
+Participez à la communauté footballistique intégrée à l'application :
+- Publiez vos expériences d'entraînement, compétences et questions
+- Téléversez des photos et vidéos personnelles de votre contenu d'entraînement
+- Suivez d'autres joueurs et interagissez avec des likes et commentaires
+- Utilisez un compte invité sur votre appareil ou créez un compte complet pour synchroniser
+
+Le contenu de la communauté est modéré pour protéger les droits d'auteur et maintenir une expérience respectueuse.
+
+Votre profil sportif
+
+Créez un profil avec votre nom d'utilisateur, photo, poste, rang, points et publications dans la communauté.
+
+Commencer
+
+Vous pouvez commencer l'entraînement sans inscription. La progression est enregistrée sur votre appareil, et vous pouvez créer un compte plus tard pour synchroniser vos données et rejoindre la communauté. La connexion par e-mail ou Google est prise en charge.
+
+Pour qui est cette application ?
+
+- Joueurs de football débutants
+- Amateurs recherchant un plan d'entraînement structuré
+- Jeunes joueurs souhaitant développer des compétences supplémentaires
+- Joueurs à tous les postes sur le terrain
+- Toute personne souhaitant améliorer sa condition physique footballistique de manière structurée
+
+Fonctionnalités supplémentaires
+
+- Interface facile à utiliser
+- Prise en charge de plusieurs langues
+- Quiz de poste pour vous aider à choisir votre rôle
+- Changement de poste et de niveau dans les paramètres
+- Réinitialisation de la progression si nécessaire
+- Politique de confidentialité et conditions d'utilisation dans l'application
+
+Choisissez votre poste, commencez l'entraînement, suivez vos progrès et rejoignez la communauté des joueurs.
+
+───────────────────────────────────────────
+Notes de conformité Google Play :
+- Sans emoji dans le titre ou la description courte
+- Sans affirmations de classement (meilleur, n°1, top)
+- Sans affirmations non vérifiables
+- Sans appels au téléchargement
+- Sans promesses de résultats garantis
+- La description correspond aux fonctionnalités réelles de l'application

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="حذف حساب وبيانات تطبيق أكاديمية تدريب كرة القدم — Football Training Academy" />
+  <title>حذف الحساب — أكاديمية تدريب كرة القدم</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #141e30;
+      --text: #eef2f7;
+      --muted: #9aa8bc;
+      --accent: #38bdf8;
+      --accent2: #3ddc84;
+      --border: #243044;
+      --danger: #ff6b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, "Arabic Typesetting", Arial, sans-serif;
+      background: linear-gradient(160deg, #0b1220 0%, #132238 100%);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 48px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; position: relative; }
+    .lang-toggle {
+      position: fixed;
+      top: 16px;
+      inset-inline-end: 16px;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+    .lang-toggle:hover { border-color: var(--accent); background: #1a2840; }
+    .lang-toggle svg { width: 20px; height: 20px; fill: var(--accent); flex-shrink: 0; }
+    .app-banner {
+      background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #06b6d4 100%);
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 18px;
+      margin-top: 8px;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(37, 99, 235, 0.35);
+    }
+    .app-banner .app-name-ar {
+      font-size: 1.65rem;
+      font-weight: 900;
+      margin: 0 0 4px;
+      color: #fff;
+    }
+    .app-banner .app-name-en {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin: 0 0 14px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+    .app-banner .meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+    .app-banner .meta span {
+      background: rgba(0, 0, 0, 0.2);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.45rem; color: var(--accent); }
+    h2 { margin: 0 0 10px; font-size: 1.05rem; color: var(--accent2); }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    ol, ul { margin: 0; padding-inline-start: 22px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); word-break: break-all; }
+    .email-box {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 10px 0;
+      text-align: center;
+    }
+    .email-box a { font-size: 1.05rem; font-weight: 700; }
+    .danger { color: var(--danger); font-weight: 600; }
+    .developer {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .developer strong { color: var(--text); }
+    footer {
+      margin-top: 24px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.6;
+    }
+    [hidden] { display: none !important; }
+    html[dir="ltr"] body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+  </style>
+</head>
+<body>
+  <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.93 9h-3.18a15.3 15.3 0 0 0-1.16-4.02A8.03 8.03 0 0 1 19.93 11zM12 4c.88 1.24 1.52 2.85 1.86 5H10.14C10.48 6.85 11.12 5.24 12 4zM8.41 6.98A15.3 15.3 0 0 0 7.25 11H4.07a8.03 8.03 0 0 1 4.34-4.02zM4.07 13h3.18c.26 1.4.68 2.76 1.16 4.02A8.03 8.03 0 0 1 4.07 13zm5.07 7.02c-.88-1.24-1.52-2.85-1.86-5h3.72c-.34 2.15-.98 3.76-1.86 5zm5.52 0a15.3 15.3 0 0 0 1.16-4.02h3.18a8.03 8.03 0 0 1-4.34 4.02zM16.75 13H19.93a8.03 8.03 0 0 1-4.34 4.02 15.3 15.3 0 0 0-1.16-4.02z"/>
+    </svg>
+    <span id="langToggleLabel">English</span>
+  </button>
+
+  <div class="wrap">
+    <!-- Arabic (default) -->
+    <div id="content-ar">
+      <div class="app-banner">
+        <p class="app-name-ar">أكاديمية تدريب كرة القدم</p>
+        <p class="app-name-en">Football Training Academy</p>
+        <div class="meta">
+          <span>المطوّر: المهندس محمد المزيني</span>
+          <span>الحزمة: com.engalmzinifes.footballacadime</span>
+        </div>
+      </div>
+
+      <div class="developer">
+        <strong>المطوّر:</strong> المهندس محمد المزيني<br>
+        <strong>البريد الإلكتروني:</strong>
+        <a href="mailto:mhmdahmdalmzyny1@gmail.com">mhmdahmdalmzyny1@gmail.com</a>
+      </div>
+
+      <div class="hero">
+        <h1>طلب حذف الحساب والبيانات</h1>
+        <p>توضّح هذه الصفحة كيفية طلب حذف حسابك وبياناتك المرتبطة بتطبيق <strong>أكاديمية تدريب كرة القدم (Football Training Academy)</strong> على Google Play.</p>
+        <p>يمكنك حذف حسابك في أي وقت. تقدم التدريب المحفوظ <strong>محلياً على جهازك</strong> لا يُحذف تلقائياً مع حذف الحساب السحابي.</p>
+      </div>
+
+      <div class="card">
+        <h2>الطريقة 1 — من داخل التطبيق (فوري — مُفضّل)</h2>
+        <ol>
+          <li>افتح تطبيق <strong>أكاديمية تدريب كرة القدم</strong>.</li>
+          <li>اذهب إلى <strong>الإعدادات</strong> (أيقونة الترس).</li>
+          <li>في قسم <strong>الحساب</strong>، اختر <strong>حذف الحساب / الملف الشخصي</strong>.</li>
+          <li>اقرأ التحذير، ثم اضغط <strong>حذف نهائي</strong> للتأكيد.</li>
+          <li>يُحذف حسابك وبياناتك السحابية فوراً ويُعاد تشغيل التطبيق من البداية على هذا الجهاز.</li>
+        </ol>
+        <p><strong>مدة المعالجة:</strong> فورية عند الحذف من التطبيق.</p>
+      </div>
+
+      <div class="card">
+        <h2>الطريقة 2 — عبر البريد الإلكتروني</h2>
+        <p>إذا لم تستطع الدخول إلى التطبيق، أرسل طلب حذف من <strong>البريد الإلكتروني المرتبط بحسابك</strong> إلى:</p>
+        <div class="email-box">
+          <a href="mailto:mhmdahmdalmzyny1@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A8%20-%20%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%20%D9%83%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%85">mhmdahmdalmzyny1@gmail.com</a>
+        </div>
+        <p>اذكر في الرسالة:</p>
+        <ul>
+          <li>اسم التطبيق: <strong>أكاديمية تدريب كرة القدم</strong></li>
+          <li>اسم المستخدم أو البريد المستخدم في التسجيل</li>
+          <li>طلب صريح لحذف الحساب وجميع البيانات المرتبطة</li>
+        </ul>
+        <p><strong>مدة المعالجة:</strong> خلال <strong>7 أيام عمل</strong> من استلام الطلب.</p>
+      </div>
+
+      <div class="card">
+        <h2>البيانات التي تُحذف</h2>
+        <ul>
+          <li>حساب تسجيل الدخول (Firebase Authentication)</li>
+          <li>ملف المستخدم: الاسم، اسم المستخدم، البريد، الصورة، المركز، الرتبة، النقاط</li>
+          <li>تقدم التدريب المحفوظ في السحابة</li>
+          <li>منشوراتك وتعليقاتك في المجتمع (تُعلَّم كمحذوفة أو تُزال)</li>
+          <li>بيانات الضيف المرتبطة بحساب Firebase إن وُجدت</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>البيانات التي قد تُحتفَظ بها أو تبقى</h2>
+        <ul>
+          <li><strong>تقدم التدريب المحلي</strong> على جهازك — يبقى حتى تحذفه من الإعدادات (<em>إعادة تعيين التقدم</em>) أو تحذف بيانات التطبيق من نظام Android.</li>
+          <li><strong>نسخ احتياطية تقنية</strong> — قد تبقى في أنظمة Firebase لمدة محدودة (حتى 30 يوماً) قبل الحذف النهائي التلقائي.</li>
+          <li><strong>سجلات أمنية أو امتثال</strong> — قد نحتفظ بحد أدنى من السجلات إذا تطلّب القانون ذلك.</li>
+          <li><strong>معرّف الإشعارات</strong> لدى OneSignal — يُزال عند إلغاء تثبيت التطبيق أو إيقاف الإشعارات.</li>
+        </ul>
+        <p class="danger">حذف الحساب من السحابة لا يمكن التراجع عنه.</p>
+      </div>
+
+      <footer>
+        آخر تحديث: يونيو 2026<br>
+        أكاديمية تدريب كرة القدم · Football Training Academy<br>
+        المطوّر: المهندس محمد المزيني ·
+        <a href="mailto:mhmdahmdalmzyny1@gmail.com">mhmdahmdalmzyny1@gmail.com</a>
+      </footer>
+    </div>
+
+    <!-- English -->
+    <div id="content-en" hidden>
+      <div class="app-banner">
+        <p class="app-name-ar">Football Training Academy</p>
+        <p class="app-name-en">أكاديمية تدريب كرة القدم</p>
+        <div class="meta">
+          <span>Developer: Eng. Mohammed Al-Mazini</span>
+          <span>Package: com.engalmzinifes.footballacadime</span>
+        </div>
+      </div>
+
+      <div class="developer">
+        <strong>Developer:</strong> Eng. Mohammed Al-Mazini<br>
+        <strong>Email:</strong>
+        <a href="mailto:mhmdahmdalmzyny1@gmail.com">mhmdahmdalmzyny1@gmail.com</a>
+      </div>
+
+      <div class="hero">
+        <h1>Account &amp; data deletion request</h1>
+        <p>This page explains how to request deletion of your account and data for <strong>Football Training Academy (أكاديمية تدريب كرة القدم)</strong> on Google Play.</p>
+        <p>You may delete your account at any time. <strong>Training progress stored locally on your device</strong> is not removed automatically when you delete your cloud account.</p>
+      </div>
+
+      <div class="card">
+        <h2>Method 1 — In the app (instant — recommended)</h2>
+        <ol>
+          <li>Open the <strong>Football Training Academy</strong> app.</li>
+          <li>Go to <strong>Settings</strong>.</li>
+          <li>Under <strong>Account</strong>, tap <strong>Delete account / profile</strong>.</li>
+          <li>Read the warning, then tap <strong>Delete permanently</strong> to confirm.</li>
+          <li>Your cloud account and data are removed immediately; the app restarts on this device.</li>
+        </ol>
+        <p><strong>Processing time:</strong> Immediate when deleted in the app.</p>
+      </div>
+
+      <div class="card">
+        <h2>Method 2 — By email</h2>
+        <p>If you cannot access the app, send a deletion request from your <strong>registered email</strong> to:</p>
+        <div class="email-box">
+          <a href="mailto:mhmdahmdalmzyny1@gmail.com?subject=Account%20deletion%20-%20Football%20Training%20Academy">mhmdahmdalmzyny1@gmail.com</a>
+        </div>
+        <p>Include in your message:</p>
+        <ul>
+          <li>App name: <strong>Football Training Academy</strong></li>
+          <li>Your username or registered email</li>
+          <li>A clear request to delete your account and all associated data</li>
+        </ul>
+        <p><strong>Processing time:</strong> Within <strong>7 business days</strong> of receiving the request.</p>
+      </div>
+
+      <div class="card">
+        <h2>Data that is deleted</h2>
+        <ul>
+          <li>Sign-in account (Firebase Authentication)</li>
+          <li>User profile: name, username, email, photo, position, rank, points</li>
+          <li>Training progress stored in the cloud</li>
+          <li>Your community posts and comments (marked deleted or removed)</li>
+          <li>Guest data linked to a Firebase account, if any</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Data that may be retained</h2>
+        <ul>
+          <li><strong>Local training progress</strong> on your device — until you use <em>Reset progress</em> in Settings or clear app data in Android.</li>
+          <li><strong>Technical backups</strong> — may remain in Firebase systems for a limited period (up to 30 days) before automatic permanent deletion.</li>
+          <li><strong>Security or legal logs</strong> — minimal records if required by law.</li>
+          <li><strong>Push notification token</strong> at OneSignal — removed when you uninstall the app or disable notifications.</li>
+        </ul>
+        <p class="danger">Cloud account deletion cannot be undone.</p>
+      </div>
+
+      <footer>
+        Last updated: June 2026<br>
+        Football Training Academy · أكاديمية تدريب كرة القدم<br>
+        Developer: Eng. Mohammed Al-Mazini ·
+        <a href="mailto:mhmdahmdalmzyny1@gmail.com">mhmdahmdalmzyny1@gmail.com</a>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'acadima_delete_account_lang';
+      var html = document.documentElement;
+      var contentEn = document.getElementById('content-en');
+      var contentAr = document.getElementById('content-ar');
+      var toggle = document.getElementById('langToggle');
+      var toggleLabel = document.getElementById('langToggleLabel');
+
+      var titles = {
+        ar: 'حذف الحساب — أكاديمية تدريب كرة القدم',
+        en: 'Delete Account — Football Training Academy'
+      };
+
+      function setLang(lang) {
+        var isAr = lang === 'ar';
+        html.lang = lang;
+        html.dir = isAr ? 'rtl' : 'ltr';
+        contentEn.hidden = isAr;
+        contentAr.hidden = !isAr;
+        toggleLabel.textContent = isAr ? 'English' : 'العربية';
+        toggle.setAttribute('aria-label', isAr ? 'Switch to English' : 'التبديل إلى الإنجليزية');
+        document.title = titles[lang];
+        try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+      }
+
+      toggle.addEventListener('click', function () {
+        setLang(html.lang === 'ar' ? 'en' : 'ar');
+      });
+
+      var saved = null;
+      try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+      setLang(saved === 'en' ? 'en' : 'ar');
+    })();
+  </script>
+</body>
+</html>

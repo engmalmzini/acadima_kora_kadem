@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Ficha Google Play — Español
+(Conforme con la política Metadata de Google Play)
+═══════════════════════════════════════════
+
+■ Nombre de la aplicación (30 caracteres máx.)
+───────────────────────────────────────────
+Academia Entrenamiento Fútbol
+(29 caracteres)
+
+■ Descripción breve (80 caracteres máx.)
+───────────────────────────────────────────
+Entrenamiento de fútbol por posición: rutinas diarias, progreso y rangos.
+(73 caracteres)
+
+■ Descripción completa (hasta 5000 caracteres)
+───────────────────────────────────────────
+
+Academia de Entrenamiento de Fútbol es una plataforma que combina planes de entrenamiento diarios estructurados, ejercicios de fútbol según tu posición, un sistema de rangos y una comunidad de jugadores para aficionados y jóvenes.
+
+Ya seas portero, defensa, centrocampista o delantero, la aplicación ofrece un programa de entrenamiento adaptado a tu rol en el campo. Cada día de entrenamiento incluye ejercicios progresivos para desarrollar habilidades futbolísticas, condición física, velocidad, control del balón y conciencia táctica.
+
+¿Por qué Academia de Entrenamiento de Fútbol?
+
+Nos enfocamos específicamente en el jugador de fútbol. El entrenamiento de portero difiere del de delantero, y los centrocampistas necesitan un plan distinto al de los defensas. La aplicación está diseñada para apoyar el desarrollo de habilidades desde nivel principiante hasta avanzado.
+
+Plan de entrenamiento diario por posición y nivel
+
+- Elige tu posición: portero, defensa, centrocampista o delantero
+- Establece tu nivel de entrenamiento
+- Sigue un programa estructurado de 30 días de ejercicios organizados
+- Cada día de entrenamiento incluye ejercicios con instrucciones
+- Progreso independiente por posición y nivel
+- El progreso se guarda en tu dispositivo y se sincroniza con tu cuenta al iniciar sesión
+
+Seguimiento del progreso y sistema de rangos
+
+Completa cada día de entrenamiento para ganar puntos de rango que te avanzan de Principiante a Aficionado, Intermedio, Profesional y Rango Estrella. Sigue los días completados, el avance del plan y tus puntos totales en un panel de progreso claro.
+
+Comunidad de jugadores interactiva
+
+Participa en la comunidad de fútbol dentro de la aplicación:
+- Publica experiencias de entrenamiento, habilidades y preguntas
+- Sube fotos y videos personales de tu contenido de entrenamiento
+- Sigue a otros jugadores e interactúa con me gusta y comentarios
+- Usa una cuenta de invitado en tu dispositivo o crea una cuenta completa para sincronizar
+
+El contenido de la comunidad se revisa para proteger derechos de autor y mantener una experiencia respetuosa.
+
+Tu perfil deportivo
+
+Crea un perfil con tu nombre de usuario, foto, posición, rango, puntos y publicaciones en la comunidad.
+
+Empezar
+
+Puedes comenzar a entrenar sin registrarte. El progreso se guarda en tu dispositivo y puedes crear una cuenta más tarde para sincronizar datos y unirte a la comunidad. Se admite inicio de sesión con correo electrónico o Google.
+
+¿Para quién es esta aplicación?
+
+- Jugadores de fútbol principiantes
+- Aficionados que buscan un plan de entrenamiento estructurado
+- Jóvenes que desean desarrollar habilidades adicionales
+- Jugadores en todas las posiciones del campo
+- Quienes desean mejorar su condición física futbolística de forma estructurada
+
+Más funciones
+
+- Interfaz fácil de usar
+- Soporte de varios idiomas
+- Cuestionario de posición para ayudarte a elegir tu rol
+- Cambio de posición y nivel en ajustes
+- Restablecimiento del progreso cuando sea necesario
+- Política de privacidad y términos de uso en la aplicación
+
+Elige tu posición, empieza a entrenar, sigue tu progreso y conéctate con la comunidad de jugadores.
+
+───────────────────────────────────────────
+Notas de cumplimiento de Google Play:
+- Sin emojis en título o descripción breve
+- Sin afirmaciones de ranking (mejor, n.º 1, top)
+- Sin afirmaciones no verificables
+- Sin llamadas a la descarga
+- Sin promesas de resultados garantizados
+- La descripción coincide con las funciones reales de la aplicación

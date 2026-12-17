@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Scheda Google Play — Italiano
+(Conforme alla policy Metadata di Google Play)
+═══════════════════════════════════════════
+
+■ Nome dell'app (max 30 caratteri)
+───────────────────────────────────────────
+Accademia Allenamento Calcio
+(28 caratteri)
+
+■ Descrizione breve (max 80 caratteri)
+───────────────────────────────────────────
+Allenamento calcio per ruolo: esercizi giornalieri, progressi e ranghi.
+(72 caratteri)
+
+■ Descrizione completa (fino a 5000 caratteri)
+───────────────────────────────────────────
+
+Accademia di Allenamento Calcistico è una piattaforma che combina piani di allenamento quotidiani strutturati, esercizi di calcio in base al ruolo, un sistema di ranghi e una community di giocatori per dilettanti e giovani.
+
+Che tu sia portiere, difensore, centrocampista o attaccante, l'app offre un programma di allenamento adatto al tuo ruolo in campo. Ogni giorno di allenamento include esercizi progressivi per sviluppare abilità calcistiche, forma fisica, velocità, controllo palla e consapevolezza tattica.
+
+Perché Accademia di Allenamento Calcistico?
+
+Ci concentriamo specificamente sul calciatore. L'allenamento del portiere differisce da quello dell'attaccante, e i centrocampisti hanno bisogno di un piano diverso dai difensori. L'app è pensata per supportare lo sviluppo delle abilità dal livello principiante a quello avanzato.
+
+Piano di allenamento quotidiano per ruolo e livello
+
+- Scegli il tuo ruolo: portiere, difensore, centrocampista o attaccante
+- Imposta il tuo livello di allenamento
+- Segui un programma strutturato di 30 giorni di esercizi organizzati
+- Ogni giorno di allenamento include esercizi con istruzioni
+- Progresso indipendente per ruolo e livello
+- I progressi vengono salvati sul dispositivo e sincronizzati con l'account al login
+
+Monitoraggio progressi e sistema ranghi
+
+Completa ogni giorno di allenamento per guadagnare punti rango che ti fanno avanzare da Principiante a Dilettante, Intermedio, Professionista e Rango Stella. Monitora i giorni completati, l'avanzamento del piano e i punti totali su una dashboard chiara.
+
+Community di giocatori interattiva
+
+Partecipa alla community calcistica nell'app:
+- Pubblica esperienze di allenamento, abilità e domande
+- Carica foto e video personali del tuo contenuto di allenamento
+- Segui altri giocatori e interagisci con like e commenti
+- Usa un account ospite sul dispositivo o crea un account completo per sincronizzare
+
+I contenuti della community vengono revisionati per proteggere il copyright e mantenere un'esperienza rispettosa.
+
+Il tuo profilo sportivo
+
+Crea un profilo con nome utente, foto, ruolo, rango, punti e post nella community.
+
+Inizia subito
+
+Puoi iniziare ad allenarti senza registrarti. I progressi vengono salvati sul dispositivo e puoi creare un account in seguito per sincronizzare i dati e unirti alla community. È supportato l'accesso con email o Google.
+
+Per chi è questa app?
+
+- Calciatori principianti
+- Dilettanti in cerca di un piano di allenamento strutturato
+- Giovani che vogliono sviluppare abilità aggiuntive
+- Giocatori in tutte le posizioni in campo
+- Chi desidera migliorare la forma fisica calcistica in modo strutturato
+
+Altre funzionalità
+
+- Interfaccia facile da usare
+- Supporto multilingue
+- Quiz sul ruolo per aiutarti a scegliere la posizione
+- Cambio ruolo e livello nelle impostazioni
+- Reset dei progressi quando necessario
+- Informativa sulla privacy e termini d'uso nell'app
+
+Scegli il tuo ruolo, inizia ad allenarti, monitora i progressi e connettiti con la community dei giocatori.
+
+───────────────────────────────────────────
+Note di conformità Google Play:
+- Nessuna emoji in titolo o descrizione breve
+- Nessuna affermazione di ranking (migliore, n. 1, top)
+- Nessuna affermazione non verificabile
+- Nessun invito al download
+- Nessuna promessa di risultati garantiti
+- La descrizione corrisponde alle funzionalità reali dell'app

@@ -1,0 +1,101 @@
+# Codemagic workflows for Football Training Academy.
+# Bundle ID: com.engalmzinifes.footballacadime
+#
+# Before the signed workflow:
+# 1. App Store Connect app exists with this bundle ID.
+# 2. App ID has Push Notifications and Sign in with Apple.
+# 3. Teams > Integrations: App Store Connect API key named "codemagic".
+# 4. A new App Store provisioning profile for this bundle ID
+#    (do not reuse the American football profile).
+
+workflows:
+  ios-release:
+    name: iOS App Store
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.engalmzinifes.footballacadime
+      vars:
+        BUNDLE_ID: com.engalmzinifes.footballacadime
+    scripts:
+      - name: Set up code signing
+        script: xcode-project use-profiles
+      - name: Get Flutter packages
+        script: |
+          flutter pub get
+          flutter precache --ios
+      - name: Install CocoaPods
+        script: |
+          cd ios
+          rm -rf Pods Podfile.lock
+          pod repo update
+          pod install --repo-update
+      - name: Flutter build IPA
+        script: |
+          set -e
+          set +e
+          LATEST_RAW=$(app-store-connect get-latest-build-number "$BUNDLE_ID" 2>&1)
+          LOOKUP_STATUS=$?
+          set -e
+          echo "Build number lookup status=$LOOKUP_STATUS"
+          echo "$LATEST_RAW"
+          LATEST=$(printf '%s\n' "$LATEST_RAW" | tail -n 1 | tr -d '[:space:]')
+          case "$LATEST" in
+            ''|*[!0-9]*) LATEST=0 ;;
+          esac
+          PUBSPEC_BUILD=$(sed -n 's/^version:.*+\([0-9][0-9]*\).*/\1/p' pubspec.yaml | head -n 1)
+          case "$PUBSPEC_BUILD" in
+            ''|*[!0-9]*) PUBSPEC_BUILD=0 ;;
+          esac
+          BUILD_NAME=$(sed -n 's/^version: *\([0-9][0-9.]*\).*/\1/p' pubspec.yaml | head -n 1)
+          BUILD_NUMBER=$((LATEST + 1))
+          if [ "$PUBSPEC_BUILD" -gt "$BUILD_NUMBER" ]; then
+            BUILD_NUMBER=$PUBSPEC_BUILD
+          fi
+          echo "Latest uploaded build: $LATEST"
+          echo "Using $BUILD_NAME ($BUILD_NUMBER)"
+          flutter build ipa --release \
+            --build-name="$BUILD_NAME" \
+            --build-number="$BUILD_NUMBER" \
+            --export-options-plist=/Users/builder/export_options.plist
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        submit_to_app_store: false
+
+  ios-unsigned:
+    name: iOS unsigned (no Apple keys yet)
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Get Flutter packages
+        script: |
+          flutter pub get
+          flutter precache --ios
+      - name: Install CocoaPods
+        script: |
+          cd ios
+          rm -rf Pods Podfile.lock
+          pod repo update
+          pod install --repo-update
+      - name: Build iOS (no codesign)
+        script: |
+          flutter build ios --release --no-codesign
+    artifacts:
+      - build/ios/iphoneos/*.app
+      - /tmp/xcodebuild_logs/*.log

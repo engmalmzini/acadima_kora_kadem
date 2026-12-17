@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Football Training Academy</string>
+    <!-- AdMob App ID — يجب أن يطابق lib/core/constants/admob_config.dart -->
+    <string name="admob_app_id">ca-app-pub-4744876074298605~7238373488</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches Flutter splash gradient (AppDecorations.screenGradient) -->
+    <color name="splash_background">#FF0F172A</color>
+    <color name="splash_background_top">#FF0C1929</color>
+    <color name="splash_background_bottom">#FF070B14</color>
+</resources>

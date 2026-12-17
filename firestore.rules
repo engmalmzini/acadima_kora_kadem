@@ -1,0 +1,212 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        request.auth.token.email == 'acadima.admin@footballacadime.app'
+        || (
+          exists(/databases/$(database)/documents/users/$(request.auth.uid))
+          && get(/databases/$(database)/documents/users/$(request.auth.uid))
+              .data.get('isAdmin', false) == true
+        )
+      );
+    }
+
+    function isPublishedPost() {
+      return resource.data.isPublished == true
+        && resource.data.isDeleted != true;
+    }
+
+    match /users/{userId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.auth.uid == userId;
+      allow update: if isOwner(userId)
+                    || isAdmin()
+                    || (isSignedIn()
+                        && request.resource.data.diff(resource.data)
+                            .affectedKeys()
+                            .hasOnly(['followersCount']));
+      allow delete: if isAdmin();
+
+      match /training_progress/{dayId} {
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId);
+      }
+
+      match /followers/{followerId} {
+        allow read: if true;
+        allow create: if isSignedIn() && request.auth.uid == followerId;
+        allow delete: if isSignedIn() && request.auth.uid == followerId;
+      }
+
+      match /following/{targetId} {
+        allow read: if true;
+        allow create: if isSignedIn() && request.auth.uid == userId;
+        allow delete: if isSignedIn() && request.auth.uid == userId;
+      }
+
+      match /fcm_tokens/{tokenId} {
+        allow read: if isOwner(userId);
+        allow create, update, delete: if isOwner(userId);
+      }
+    }
+
+    match /posts/{postId} {
+      function userGuestDeviceId() {
+        return isSignedIn()
+          ? get(/databases/$(database)/documents/users/$(request.auth.uid))
+              .data.get('guestDeviceId', '')
+          : '';
+      }
+
+      function deviceOwnsGuestPost() {
+        return isSignedIn()
+          && resource.data.authorUid == null
+          && resource.data.guestDeviceId != null
+          && resource.data.guestDeviceId == userGuestDeviceId();
+      }
+
+      function isClaimingOwnGuestPost() {
+        return deviceOwnsGuestPost()
+          && request.resource.data.authorUid == request.auth.uid
+          && request.resource.data.diff(resource.data).affectedKeys()
+              .hasOnly([
+                'authorUid',
+                'authorUsername',
+                'authorPhotoUrl',
+                'guestName',
+                'guestRank',
+                'guestDeviceId'
+              ]);
+      }
+
+      function postContentHasLinks(content) {
+        return content.matches('.*://.*')
+          || content.matches('.*[wW][wW][wW]\\..*')
+          || content.matches('.*\\.(com|net|org|io|co|me|app|shop|link|tv|xyz|online|site)(/|\\s|$).*')
+          || content.matches('.*\\.(com|net|org|io|co|me|app|shop|link|tv|xyz|online|site)$');
+      }
+
+      function postContentIsClean(content) {
+        return content is string && !postContentHasLinks(content);
+      }
+
+      // الأدمن: قراءة منفصلة حتى تعمل استعلامات list على كل المنشورات
+      allow read: if isAdmin();
+      allow read: if isPublishedPost()
+                  || (isSignedIn() && resource.data.authorUid == request.auth.uid);
+
+      // إنشاء منشور عام، أو خاص من الأدمن (بطاقة التقييم)
+      allow create: if request.resource.data.isDeleted != true
+                    && postContentIsClean(request.resource.data.content)
+                    && (
+                      request.resource.data.isPublished == true
+                      || (isAdmin() && request.resource.data.isPublished == false)
+                    );
+
+      allow update: if isAdmin()
+                    || (isSignedIn()
+                        && resource.data.authorUid == request.auth.uid
+                        && postContentIsClean(request.resource.data.content))
+                    || isClaimingOwnGuestPost()
+                    || (deviceOwnsGuestPost()
+                        && request.resource.data.diff(resource.data).affectedKeys()
+                            .hasOnly(['content'])
+                        && postContentIsClean(request.resource.data.content))
+                    || request.resource.data.diff(resource.data).affectedKeys()
+                        .hasOnly(['likesCount', 'commentsCount']);
+
+      allow delete: if isAdmin();
+
+      match /comments/{commentId} {
+        allow read: if true;
+        allow create: if request.resource.data.content is string
+                      && request.resource.data.content.size() > 0
+                      && request.resource.data.postId is string;
+        allow update: if isAdmin()
+                      || (isSignedIn() && resource.data.authorUid == request.auth.uid)
+                      || request.resource.data.diff(resource.data).affectedKeys()
+                          .hasOnly(['likesCount']);
+        allow delete: if isAdmin()
+                      || (isSignedIn() && resource.data.authorUid == request.auth.uid);
+
+        match /likes/{likeId} {
+          allow read: if true;
+          allow create: if isSignedIn() && request.auth.uid == likeId;
+          allow delete: if isSignedIn() && request.auth.uid == likeId;
+        }
+      }
+
+      match /likes/{likeId} {
+        allow read: if true;
+        allow create: if isSignedIn() && request.auth.uid == likeId;
+        allow delete: if isSignedIn() && request.auth.uid == likeId;
+      }
+    }
+
+    match /admin_queue/{postId} {
+      allow read, update, delete: if isAdmin();
+      // السماح بإضافة منشور للمراجعة عند النشر
+      allow create: if request.resource.data.postId is string
+                    && request.resource.data.reason is string;
+    }
+
+    match /reported_accounts/{uid} {
+      allow read, write: if isAdmin();
+    }
+
+    match /app_config/{docId} {
+      allow read: if true;
+      allow write: if isAdmin()
+        && (!('adsEnabled' in request.resource.data)
+            || request.resource.data.adsEnabled is bool)
+        && (!('appDisabled' in request.resource.data)
+            || request.resource.data.appDisabled is bool);
+    }
+
+    match /training_plans/{dayId} {
+      allow read: if true;
+      allow write: if isAdmin();
+
+      match /exercises/{exerciseId} {
+        allow read: if true;
+        allow write: if isAdmin();
+      }
+    }
+
+    // اختبار التقييم الأسبوعي
+    match /rating_assessments/{id} {
+      allow read: if isAdmin()
+                  || (isSignedIn() && resource.data.uid == request.auth.uid);
+      allow create: if isSignedIn()
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.status == 'submitted';
+      allow update, delete: if isAdmin();
+    }
+
+    match /video_playback_errors/{docId} {
+      allow create: if request.resource.data.keys().hasAll([
+                        'videoCode', 'stage', 'reason', 'createdAt'
+                      ])
+                    && request.resource.data.videoCode is string
+                    && request.resource.data.videoCode.size() > 0
+                    && request.resource.data.videoCode.size() < 64
+                    && request.resource.data.stage is string
+                    && request.resource.data.stage.size() < 64
+                    && request.resource.data.reason is string
+                    && request.resource.data.reason.size() > 0
+                    && request.resource.data.reason.size() < 2000;
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}

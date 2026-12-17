@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Google Play Listesi — Türkçe
+(Google Play Metadata politikasına uygun)
+═══════════════════════════════════════════
+
+■ Uygulama adı (en fazla 30 karakter)
+───────────────────────────────────────────
+Futbol Antrenman Akademisi
+(26 karakter)
+
+■ Kısa açıklama (en fazla 80 karakter)
+───────────────────────────────────────────
+Pozisyona göre futbol antrenmanı: günlük egzersizler, ilerleme ve rütbeler.
+(74 karakter)
+
+■ Tam açıklama (5000 karaktere kadar)
+───────────────────────────────────────────
+
+Futbol Antrenman Akademisi; yapılandırılmış günlük antrenman planları, pozisyona özel futbol egzersizleri, rütbe sistemi ve amatör ve genç oyuncular için bir oyuncu topluluğunu bir araya getiren bir antrenman platformudur.
+
+Kaleci, defans, orta saha veya forvet olsanız da uygulama, sahada rolünüze uygun bir antrenman programı sunar. Her antrenman günü; futbol becerileri, futbol kondisyonu, hız, top kontrolü ve taktik farkındalığını geliştirmek için kademeli egzersizler içerir.
+
+Neden Futbol Antrenman Akademisi?
+
+Özellikle futbol oyuncusuna odaklanıyoruz. Kaleci antrenmanı forvet antrenmanından farklıdır ve orta saha oyuncularının defans oyuncularından farklı bir plana ihtiyacı vardır. Uygulama, başlangıç seviyesinden ileri seviyeye beceri gelişimini desteklemek için tasarlanmıştır.
+
+Pozisyon ve seviyeye göre günlük antrenman planı
+
+- Pozisyonunuzu seçin: kaleci, defans, orta saha veya forvet
+- Antrenman seviyenizi belirleyin
+- 30 günlük düzenli egzersiz programını takip edin
+- Her antrenman günü rehberli egzersizler içerir
+- Pozisyon ve seviye başına bağımsız ilerleme
+- İlerleme cihazınızda kaydedilir ve giriş yaptığınızda hesabınızla senkronize edilir
+
+İlerleme takibi ve rütbe sistemi
+
+Her antrenman gününü tamamlayarak Başlangıç'tan Amatör, Orta, Profesyonel ve Yıldız rütbesine yükselmenizi sağlayan rütbe puanları kazanın. Tamamlanan antrenman günlerini, plan ilerlemesini ve toplam puanlarınızı net bir ilerleme panelinden takip edin.
+
+Etkileşimli oyuncu topluluğu
+
+Uygulama içi futbol topluluğuna katılın:
+- Antrenman deneyimlerinizi, becerilerinizi ve sorularınızı paylaşın
+- Antrenman içeriğinize ait kişisel fotoğraf ve videolar yükleyin
+- Diğer oyuncuları takip edin ve beğeni ve yorumlarla etkileşime geçin
+- Cihazınızda misafir hesabı kullanın veya senkronizasyon için tam hesap oluşturun
+
+Topluluk içeriği telif haklarını korumak ve saygılı bir deneyim sağlamak için incelenir.
+
+Sporcu profiliniz
+
+Kullanıcı adı, fotoğraf, pozisyon, rütbe, puanlar ve topluluk gönderilerinizle bir profil oluşturun.
+
+Başlayın
+
+Kayıt olmadan antrenmana başlayabilirsiniz. İlerleme cihazınızda kaydedilir ve daha sonra verilerinizi senkronize etmek ve topluluğa katılmak için hesap oluşturabilirsiniz. E-posta veya Google ile giriş desteklenir.
+
+Bu uygulama kimler için?
+
+- Yeni başlayan futbol oyuncuları
+- Yapılandırılmış antrenman planı arayan amatörler
+- Ek beceri geliştirmek isteyen genç oyuncular
+- Sahadaki tüm pozisyonlardaki oyuncular
+- Futbol kondisyonunu sistematik şekilde geliştirmek isteyenler
+
+Ek özellikler
+
+- Kullanımı kolay arayüz
+- Çoklu dil desteği
+- Pozisyon seçimine yardımcı pozisyon testi
+- Ayarlardan pozisyon ve seviye değiştirme
+- Gerektiğinde ilerlemeyi sıfırlama
+- Uygulama içi gizlilik politikası ve kullanım şartları
+
+Pozisyonunuzu seçin, antrenmana başlayın, ilerlemenizi takip edin ve oyuncu topluluğuyla bağlantı kurun.
+
+───────────────────────────────────────────
+Google Play uyumluluk notları:
+- Başlık veya kısa açıklamada emoji yok
+- Sıralama iddiaları yok (en iyi, 1 numara, en çok)
+- Doğrulanamayan iddialar yok
+- İndirme çağrıları yok
+- Garantili sonuç vaatleri yok
+- Açıklama uygulamanın gerçek özellikleriyle uyumlu

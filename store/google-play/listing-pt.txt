@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Listagem Google Play — Português
+(Conforme com a política Metadata do Google Play)
+═══════════════════════════════════════════
+
+■ Nome do aplicativo (máx. 30 caracteres)
+───────────────────────────────────────────
+Academia Treino de Futebol
+(26 caracteres)
+
+■ Descrição curta (máx. 80 caracteres)
+───────────────────────────────────────────
+Treino de futebol por posição: drills diários, progresso e patentes.
+(68 caracteres)
+
+■ Descrição completa (até 5000 caracteres)
+───────────────────────────────────────────
+
+Academia de Treinamento de Futebol é uma plataforma que combina planos de treino diários estruturados, exercícios de futebol por posição, um sistema de patentes e uma comunidade de jogadores para amadores e jovens.
+
+Seja goleiro, zagueiro, meio-campista ou atacante, o aplicativo oferece um programa de treino adequado ao seu papel em campo. Cada dia de treino inclui exercícios progressivos para desenvolver habilidades de futebol, condicionamento, velocidade, controle de bola e consciência tática.
+
+Por que Academia de Treinamento de Futebol?
+
+Focamos especificamente no jogador de futebol. O treino de goleiro difere do treino de atacante, e meio-campistas precisam de um plano diferente dos zagueiros. O aplicativo foi projetado para apoiar o desenvolvimento de habilidades do nível iniciante ao avançado.
+
+Plano de treino diário por posição e nível
+
+- Escolha sua posição: goleiro, zagueiro, meio-campo ou atacante
+- Defina seu nível de treino
+- Siga um programa estruturado de 30 dias de exercícios organizados
+- Cada dia de treino inclui exercícios com orientações
+- Progresso independente por posição e nível
+- O progresso é salvo no dispositivo e sincronizado com sua conta ao entrar
+
+Acompanhamento de progresso e sistema de patentes
+
+Complete cada dia de treino para ganhar pontos de patente que avançam você de Iniciante a Amador, Intermediário, Profissional e Patente Estrela. Acompanhe dias concluídos, progresso do plano e pontos totais em um painel claro.
+
+Comunidade de jogadores interativa
+
+Participe da comunidade de futebol no aplicativo:
+- Publique experiências de treino, habilidades e perguntas
+- Envie fotos e vídeos pessoais do seu conteúdo de treino
+- Siga outros jogadores e interaja com curtidas e comentários
+- Use uma conta convidado no dispositivo ou crie uma conta completa para sincronizar
+
+O conteúdo da comunidade é revisado para proteger direitos autorais e manter uma experiência respeitosa.
+
+Seu perfil esportivo
+
+Crie um perfil com nome de usuário, foto, posição, patente, pontos e publicações na comunidade.
+
+Comece agora
+
+Você pode começar a treinar sem se registrar. O progresso é salvo no dispositivo, e você pode criar uma conta depois para sincronizar dados e entrar na comunidade. Login com e-mail ou Google é suportado.
+
+Para quem é este aplicativo?
+
+- Jogadores de futebol iniciantes
+- Amadores que buscam um plano de treino estruturado
+- Jovens que desejam desenvolver habilidades adicionais
+- Jogadores em todas as posições em campo
+- Quem deseja melhorar a condição física para futebol de forma estruturada
+
+Mais recursos
+
+- Interface fácil de usar
+- Suporte a vários idiomas
+- Quiz de posição para ajudar na escolha do papel
+- Alteração de posição e nível nas configurações
+- Redefinição do progresso quando necessário
+- Política de privacidade e termos de uso no aplicativo
+
+Escolha sua posição, comece a treinar, acompanhe seu progresso e conecte-se com a comunidade de jogadores.
+
+───────────────────────────────────────────
+Notas de conformidade Google Play:
+- Sem emojis no título ou descrição curta
+- Sem afirmações de ranking (melhor, nº 1, top)
+- Sem afirmações não verificáveis
+- Sem chamadas para download
+- Sem promessas de resultados garantidos
+- A descrição corresponde aos recursos reais do aplicativo

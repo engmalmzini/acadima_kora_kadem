@@ -1,0 +1,84 @@
+═══════════════════════════════════════════
+Google Play-Eintrag — Deutsch
+(Konform mit der Google Play Metadata-Richtlinie)
+═══════════════════════════════════════════
+
+■ App-Name (max. 30 Zeichen)
+───────────────────────────────────────────
+Fußball-Trainingsakademie
+(25 Zeichen)
+
+■ Kurzbeschreibung (max. 80 Zeichen)
+───────────────────────────────────────────
+Fußballtraining nach Position: tägliche Übungen, Fortschritt und Ränge.
+(71 Zeichen)
+
+■ Vollständige Beschreibung (bis 5000 Zeichen)
+───────────────────────────────────────────
+
+Fußball-Trainingsakademie ist eine Trainingsplattform, die strukturierte tägliche Trainingspläne, positionsbezogene Fußballübungen, ein Rangsystem und eine Spielergemeinschaft für Amateure und Jugendliche vereint.
+
+Ob Torwart, Verteidiger, Mittelfeldspieler oder Stürmer – die App bietet ein Trainingsprogramm, das zu deiner Rolle auf dem Platz passt. Jeder Trainingstag enthält progressive Übungen zur Entwicklung von Fußballfähigkeiten, Fußballfitness, Schnelligkeit, Ballkontrolle und taktischem Bewusstsein.
+
+Warum Fußball-Trainingsakademie?
+
+Wir konzentrieren uns gezielt auf den Fußballspieler. Torwarttraining unterscheidet sich vom Stürmertraining, und Mittelfeldspieler brauchen einen anderen Plan als Verteidiger. Die App unterstützt die Entwicklung von Fähigkeiten vom Anfänger- bis zum Fortgeschrittenenniveau.
+
+Täglicher Trainingsplan nach Position und Level
+
+- Wähle deine Position: Torwart, Verteidiger, Mittelfeld oder Stürmer
+- Lege dein Trainingslevel fest
+- Folge einem strukturierten 30-Tage-Programm mit organisierten Übungen
+- Jeder Trainingstag enthält Übungen mit Anleitungen
+- Unabhängiger Fortschritt pro Position und Level
+- Fortschritt wird auf dem Gerät gespeichert und bei Anmeldung mit dem Konto synchronisiert
+
+Fortschrittsverfolgung und Rangsystem
+
+Schließe jeden Trainingstag ab, um Rangpunkte zu sammeln, die dich von Anfänger über Amateur und Fortgeschritten bis zum Profi- und Stern-Rang bringen. Verfolge abgeschlossene Trainingstage, Planfortschritt und Gesamtpunkte auf einem übersichtlichen Dashboard.
+
+Interaktive Spielergemeinschaft
+
+Nimm an der Fußball-Community in der App teil:
+- Veröffentliche Trainingserfahrungen, Fähigkeiten und Fragen
+- Lade persönliche Fotos und Videos deines Trainingsinhalts hoch
+- Folge anderen Spielern und interagiere mit Likes und Kommentaren
+- Nutze ein Gastkonto auf deinem Gerät oder erstelle ein vollständiges Konto zur Synchronisation
+
+Community-Inhalte werden geprüft, um Urheberrechte zu schützen und ein respektvolles Erlebnis zu gewährleisten.
+
+Dein Sportprofil
+
+Erstelle ein Profil mit Benutzername, Foto, Position, Rang, Punkten und Community-Beiträgen.
+
+Loslegen
+
+Du kannst ohne Registrierung mit dem Training beginnen. Der Fortschritt wird auf deinem Gerät gespeichert, und du kannst später ein Konto erstellen, um Daten zu synchronisieren und der Community beizutreten. Anmeldung per E-Mail oder Google wird unterstützt.
+
+Für wen ist diese App?
+
+- Anfänger im Fußball
+- Amateure mit Bedarf an einem strukturierten Trainingsplan
+- Jugendliche, die zusätzliche Fähigkeiten entwickeln möchten
+- Spieler in allen Feldpositionen
+- Alle, die ihre fußballspezifische Fitness strukturiert verbessern möchten
+
+Weitere Funktionen
+
+- Benutzerfreundliche Oberfläche
+- Mehrsprachige Unterstützung
+- Positionsquiz zur Rollenwahl
+- Positions- und Levelwechsel in den Einstellungen
+- Fortschrittsrücksetzung bei Bedarf
+- Datenschutzrichtlinie und Nutzungsbedingungen in der App
+
+Wähle deine Position, starte das Training, verfolge deinen Fortschritt und verbinde dich mit der Spielergemeinschaft.
+
+───────────────────────────────────────────
+Hinweise zur Google-Play-Konformität:
+- Keine Emojis in Titel oder Kurzbeschreibung
+- Keine Ranking-Aussagen (beste, Nr. 1, top)
+- Keine nicht überprüfbaren Behauptungen
+- Keine Download-Aufforderungen
+- Keine Garantieversprechen für Ergebnisse
+- Beschreibung entspricht den tatsächlichen App-Funktionen
